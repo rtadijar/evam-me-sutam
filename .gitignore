@@ -26,6 +26,8 @@ vendor/
 *.whl
 *.log
 
+# ───── data ───────────────────────────────────────────────────────
+data/
 # ───── test / tooling artefacts ────────────────────────────────────
 htmlcov/
 .coverage
@@ -39,3 +41,5 @@ htmlcov/
 *.swp
 .DS_Store
 **/.cursorrules
+# ───── Misc ───────────────────────────────────────────────────────
+.docker-commands.md
